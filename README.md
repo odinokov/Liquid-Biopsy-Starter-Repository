@@ -2,6 +2,8 @@
 
 Learning resources for LBx.
 
+Companion reading list: [Total cfDNA concentration in cancer](total-cfdna-concentration.md) covers host contributions, prognosis, and early detection.
+
 ## 1) Core biology of cfDNA/ctDNA
 
 * **Circulating tumor nucleic acids: biology, release mechanisms, and clinical relevance** — *Molecular Cancer* (2023).
